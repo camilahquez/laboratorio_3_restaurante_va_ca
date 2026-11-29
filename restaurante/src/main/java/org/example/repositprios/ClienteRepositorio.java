@@ -1,2 +1,4 @@
-package org.example.repositprios;public class ClienteRepositorio {
+package org.example.repositprios;
+
+public class ClienteRepositorio {
 }

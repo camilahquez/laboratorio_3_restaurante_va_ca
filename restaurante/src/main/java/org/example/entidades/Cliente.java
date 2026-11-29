@@ -1,5 +1,7 @@
-package org.example;
-
+package org.example.entidades;
+import jakarta.persistence.*;
+@Entity
+@Table(name = "cliente")
 public class Cliente {
     private String cedula;
     private String nombre;
