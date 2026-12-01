@@ -6,22 +6,22 @@ import java.time.LocalDate;
 @Entity
 @Table(name = "pedido")
 public class Pedido {
-    private String id;
+    private String numero;
     private String cliente;
     private LocalDate fecha;
     private  String estado;
     @OneToMany(mappedBy = "pedido", cascade = CascadeType.ALL)
     private List<DetallePedido> detalles = new ArrayList<>();
-    public Pedido(String id, String cliente, LocalDate fecha, String estado, List<DetallePedido> detalles){
-        this.id = id;
+    public Pedido(String numero, String cliente, LocalDate fecha, String estado, List<DetallePedido> detalles){
+        this.numero = numero;
         this.cliente = cliente;
         this.fecha = fecha;
         this.estado = estado;
         this.detalles = detalles;
     }
 
-    public void setId(String id) {
-        this.id = id;
+    public void setNumero(String numero) {
+        this.numero = numero;
     }
 
     public void setEstado(String estado) {
@@ -44,8 +44,8 @@ public class Pedido {
         return estado;
     }
 
-    public String getId() {
-        return id;
+    public String getNumero() {
+        return numero;
     }
 
     public String getCliente() {
