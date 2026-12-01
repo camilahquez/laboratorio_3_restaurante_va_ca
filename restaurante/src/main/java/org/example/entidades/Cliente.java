@@ -3,10 +3,15 @@ import jakarta.persistence.*;
 @Entity
 @Table(name = "cliente")
 public class Cliente {
+    @Id
+    @Column(name = "cedula")
     private String cedula;
     private String nombre;
     private String correo;
     private String numeroCelular;
+
+    public Cliente() {
+    }
     public Cliente(String cedula, String nombre, String correo, String numeroCelular){
         this.cedula = cedula;
         this.nombre = nombre;
