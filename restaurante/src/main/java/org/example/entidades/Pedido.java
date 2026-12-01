@@ -6,12 +6,16 @@ import java.time.LocalDate;
 @Entity
 @Table(name = "pedido")
 public class Pedido {
+    @Id
     private String numero;
     private String cliente;
     private LocalDate fecha;
     private  String estado;
     @OneToMany(mappedBy = "pedido", cascade = CascadeType.ALL)
     private List<DetallePedido> detalles = new ArrayList<>();
+
+    public Pedido() {
+    }
     public Pedido(String numero, String cliente, LocalDate fecha, String estado, List<DetallePedido> detalles){
         this.numero = numero;
         this.cliente = cliente;
