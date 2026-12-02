@@ -1,10 +1,10 @@
 package org.example.servicios;
-
+import org.springframework.stereotype.Service;
 import org.example.entidades.Categoria;
 import org.example.repositorios.CategoriaRepositorio;
 import java.sql.SQLException;
 import java.util.List;
-
+@Service
 public class CategoriaServicio {
     private final CategoriaRepositorio repositorio = new CategoriaRepositorio();
 

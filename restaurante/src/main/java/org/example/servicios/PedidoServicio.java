@@ -63,17 +63,36 @@ public class PedidoServicio {
     }
 
     private void validarDetalles(List<DetallePedido> detalles) {
+
         for (DetallePedido detalle : detalles) {
+
             if (detalle.getCantidad() <= 0) {
-                throw new IllegalArgumentException("La cantidad debe ser mayor que cero");
+                throw new IllegalArgumentException(
+                        "La cantidad debe ser mayor que cero"
+                );
             }
 
             if (detalle.getPrecioUnitario() <= 0) {
-                throw new IllegalArgumentException("El precio debe ser mayor que cero");
+                throw new IllegalArgumentException(
+                        "El precio debe ser mayor que cero"
+                );
             }
 
-            double subtotal = detalle.getCantidad() * detalle.getPrecioUnitario();
+            double subtotal = detalle.getCantidad()
+                    * detalle.getPrecioUnitario();
+
             detalle.setSubtotal(subtotal);
+        }}
+        public double calcularTotal(Pedido pedido) {
+            double total = 0;
+
+            if (pedido.getDetalles() != null) {
+                for (DetallePedido detalle : pedido.getDetalles()) {
+                    total += detalle.getSubtotal();
+                }
+            }
+
+            return total;
         }
-    }
+
 }

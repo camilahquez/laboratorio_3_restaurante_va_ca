@@ -1,12 +1,12 @@
 package org.example.repositorios;
-
+import org.springframework.stereotype.Repository;
 import org.example.entidades.Pedido;
 import org.example.entidades.DetallePedido;
 
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
-
+@Repository
 public class PedidoRepositorio {
 
     private final DetallePedidoRepositorio detalleRepositorio =

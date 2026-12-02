@@ -1,6 +1,6 @@
 
 package org.example.repositorios;
-
+import org.springframework.stereotype.Repository;
 import org.example.entidades.DetallePedido;
 import org.example.entidades.Pedido;
 import org.example.entidades.Producto;
@@ -8,7 +8,7 @@ import org.example.entidades.Producto;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
-
+@Repository
 public class DetallePedidoRepositorio {
 
     public void guardar(DetallePedido d) throws SQLException {

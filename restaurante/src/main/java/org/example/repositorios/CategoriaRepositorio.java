@@ -1,10 +1,10 @@
 package org.example.repositorios;
-
+import org.springframework.stereotype.Repository;
 import org.example.entidades.Categoria;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
-
+@Repository
 public class CategoriaRepositorio {
 
     public void guardar(Categoria c) throws SQLException {

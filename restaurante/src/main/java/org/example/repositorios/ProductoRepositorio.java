@@ -1,11 +1,11 @@
 package org.example.repositorios;
-
+import org.springframework.stereotype.Repository;
 import org.example.entidades.Categoria;
 import org.example.entidades.Producto;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
-
+@Repository
 public class ProductoRepositorio {
 
     private static final String SELECT_BASE =
