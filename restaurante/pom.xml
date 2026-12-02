@@ -27,6 +27,12 @@
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
 
+        <!-- Para trabajar con entidades JPA y Hibernate -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-jpa</artifactId>
+        </dependency>
+
         <!-- Para trabajar con páginas HTML y Thymeleaf -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
